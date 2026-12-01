@@ -1,0 +1,18 @@
+{
+ "name": "vqa_qwen3vl_2b_s777",
+ "model": "Qwen/Qwen3-VL-2B-Instruct",
+ "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+ "mode": "lora",
+ "seed": 777,
+ "lr": 0.0002,
+ "eff_batch": 8,
+ "micro": 1,
+ "accum": 8,
+ "steps": 3000,
+ "short": 1000,
+ "gc": true,
+ "trainable_params": 17432576,
+ "dtypes": [
+  "torch.float32"
+ ]
+}

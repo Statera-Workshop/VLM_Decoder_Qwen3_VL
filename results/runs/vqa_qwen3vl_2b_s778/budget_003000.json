@@ -1,0 +1,43 @@
+{
+ "em": 0.8471,
+ "n": 1400,
+ "correct": 1186,
+ "per_family": {
+  "count": 0.805,
+  "exist": 1.0,
+  "color": 0.955,
+  "shape": 0.9,
+  "leftright": 0.945,
+  "nearest": 0.67,
+  "farthest": 0.655
+ },
+ "relational": 0.757,
+ "nonrelational": 0.915,
+ "examples": [
+  [
+   "2",
+   "2"
+  ],
+  [
+   "no",
+   "no"
+  ],
+  [
+   "green",
+   "green"
+  ],
+  [
+   "circle",
+   "circle"
+  ],
+  [
+   "right",
+   "right"
+  ],
+  [
+   "blue",
+   "yellow"
+  ]
+ ],
+ "step": 3000
+}
